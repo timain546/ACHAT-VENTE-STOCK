@@ -8,14 +8,12 @@ $card = static function (string $label, string $value, string $color, string $ic
         . '</div></div></div>';
 };
 ?>
-<div class="d-flex flex-wrap justify-content-between align-items-center mb-3 gap-2">
+<div class="page-heading">
     <div>
-        <h1 class="h3 mb-0">Tableau de bord Achats</h1>
-        <p class="text-muted mb-0">Vue d'ensemble de vos documents et de vos actions en attente.</p>
+        <h1>Tableau de bord Achats</h1>
+        <p>Vue d'ensemble de vos documents et des actions en attente.</p>
     </div>
-    <div class="text-muted small">
-        Rôles : <?= esc(implode(', ', $roles) ?: 'aucun') ?>
-    </div>
+    <span class="badge text-bg-light border py-2 px-3">Rôles : <?= esc(implode(', ', $roles) ?: 'aucun') ?></span>
 </div>
 
 <div class="row">

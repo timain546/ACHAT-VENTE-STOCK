@@ -8,10 +8,10 @@ $userRoles = static function (array $user): array {
     return array_map('trim', explode(',', $codes));
 };
 ?>
-<div class="d-flex flex-wrap justify-content-between align-items-center mb-3 gap-2">
+<div class="page-heading">
     <div>
-        <h1 class="h3 mb-0">Référentiels et paramètres</h1>
-        <p class="text-muted mb-0">Utilisateurs, fournisseurs, articles, TVA, centres de coût, budgets et seuils.</p>
+        <h1>Référentiels et paramètres</h1>
+        <p>Utilisateurs, fournisseurs, articles, TVA, centres de coût, budgets et seuils.</p>
     </div>
 </div>
 
