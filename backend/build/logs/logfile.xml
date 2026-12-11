@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+  <testsuite name="/home/timain/Documents/Bosse/S5/Getsion d'entreprise (Mr Tovo)/ACHAT-VENTE-STOCK/backend/phpunit.xml.dist" tests="27" assertions="86" errors="0" failures="2" skipped="0" time="0.038710">
+    <testsuite name="App" tests="27" assertions="86" errors="0" failures="2" skipped="0" time="0.038710">
+      <testsuite name="ExampleDatabaseTest" file="/home/timain/Documents/Bosse/S5/Getsion d'entreprise (Mr Tovo)/ACHAT-VENTE-STOCK/backend/tests/database/ExampleDatabaseTest.php" tests="2" assertions="3" errors="0" failures="0" skipped="0" time="0.024477">
+        <testcase name="testModelFindAll" file="/home/timain/Documents/Bosse/S5/Getsion d'entreprise (Mr Tovo)/ACHAT-VENTE-STOCK/backend/tests/database/ExampleDatabaseTest.php" line="17" class="ExampleDatabaseTest" classname="ExampleDatabaseTest" assertions="1" time="0.021423"/>
+        <testcase name="testSoftDeleteLeavesRow" file="/home/timain/Documents/Bosse/S5/Getsion d'entreprise (Mr Tovo)/ACHAT-VENTE-STOCK/backend/tests/database/ExampleDatabaseTest.php" line="28" class="ExampleDatabaseTest" classname="ExampleDatabaseTest" assertions="2" time="0.003054"/>
+      </testsuite>
+      <testsuite name="ExampleSessionTest" file="/home/timain/Documents/Bosse/S5/Getsion d'entreprise (Mr Tovo)/ACHAT-VENTE-STOCK/backend/tests/session/ExampleSessionTest.php" tests="1" assertions="1" errors="0" failures="0" skipped="0" time="0.000692">
+        <testcase name="testSessionSimple" file="/home/timain/Documents/Bosse/S5/Getsion d'entreprise (Mr Tovo)/ACHAT-VENTE-STOCK/backend/tests/session/ExampleSessionTest.php" line="10" class="ExampleSessionTest" classname="ExampleSessionTest" assertions="1" time="0.000692"/>
+      </testsuite>
+      <testsuite name="ApprovalPolicyTest" file="/home/timain/Documents/Bosse/S5/Getsion d'entreprise (Mr Tovo)/ACHAT-VENTE-STOCK/backend/tests/unit/ApprovalPolicyTest.php" tests="5" assertions="17" errors="0" failures="0" skipped="0" time="0.001005">
+        <testcase name="testCumulativeThresholds" file="/home/timain/Documents/Bosse/S5/Getsion d'entreprise (Mr Tovo)/ACHAT-VENTE-STOCK/backend/tests/unit/ApprovalPolicyTest.php" line="25" class="ApprovalPolicyTest" classname="ApprovalPolicyTest" assertions="4" time="0.000547"/>
+        <testcase name="testNonCumulativeThresholds" file="/home/timain/Documents/Bosse/S5/Getsion d'entreprise (Mr Tovo)/ACHAT-VENTE-STOCK/backend/tests/unit/ApprovalPolicyTest.php" line="33" class="ApprovalPolicyTest" classname="ApprovalPolicyTest" assertions="4" time="0.000127"/>
+        <testcase name="testLevelsAreSorted" file="/home/timain/Documents/Bosse/S5/Getsion d'entreprise (Mr Tovo)/ACHAT-VENTE-STOCK/backend/tests/unit/ApprovalPolicyTest.php" line="41" class="ApprovalPolicyTest" classname="ApprovalPolicyTest" assertions="1" time="0.000085"/>
+        <testcase name="testEmptyLevelsRequiresNothing" file="/home/timain/Documents/Bosse/S5/Getsion d'entreprise (Mr Tovo)/ACHAT-VENTE-STOCK/backend/tests/unit/ApprovalPolicyTest.php" line="52" class="ApprovalPolicyTest" classname="ApprovalPolicyTest" assertions="1" time="0.000080"/>
+        <testcase name="testNextLevelAndCompletion" file="/home/timain/Documents/Bosse/S5/Getsion d'entreprise (Mr Tovo)/ACHAT-VENTE-STOCK/backend/tests/unit/ApprovalPolicyTest.php" line="57" class="ApprovalPolicyTest" classname="ApprovalPolicyTest" assertions="7" time="0.000167"/>
+      </testsuite>
+      <testsuite name="DecimalTest" file="/home/timain/Documents/Bosse/S5/Getsion d'entreprise (Mr Tovo)/ACHAT-VENTE-STOCK/backend/tests/unit/DecimalTest.php" tests="5" assertions="23" errors="0" failures="2" skipped="0" time="0.005810">
+        <testcase name="testScaledAndStrAreExact" file="/home/timain/Documents/Bosse/S5/Getsion d'entreprise (Mr Tovo)/ACHAT-VENTE-STOCK/backend/tests/unit/DecimalTest.php" line="13" class="DecimalTest" classname="DecimalTest" assertions="5" time="0.000095"/>
+        <testcase name="testRoundingIsHalfUp" file="/home/timain/Documents/Bosse/S5/Getsion d'entreprise (Mr Tovo)/ACHAT-VENTE-STOCK/backend/tests/unit/DecimalTest.php" line="22" class="DecimalTest" classname="DecimalTest" assertions="4" time="0.005039">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">DecimalTest::testRoundingIsHalfUp
+Failed asserting that two strings are identical.
+--- Expected
++++ Actual
+@@ @@
+-'0.01'
++'0.00'
+
+/home/timain/Documents/Bosse/S5/Getsion d'entreprise (Mr Tovo)/ACHAT-VENTE-STOCK/backend/tests/unit/DecimalTest.php:27</failure>
+        </testcase>
+        <testcase name="testAddSubMulDiv" file="/home/timain/Documents/Bosse/S5/Getsion d'entreprise (Mr Tovo)/ACHAT-VENTE-STOCK/backend/tests/unit/DecimalTest.php" line="30" class="DecimalTest" classname="DecimalTest" assertions="5" time="0.000172"/>
+        <testcase name="testPercentAndComparison" file="/home/timain/Documents/Bosse/S5/Getsion d'entreprise (Mr Tovo)/ACHAT-VENTE-STOCK/backend/tests/unit/DecimalTest.php" line="39" class="DecimalTest" classname="DecimalTest" assertions="7" time="0.000163"/>
+        <testcase name="testRescaleRounds" file="/home/timain/Documents/Bosse/S5/Getsion d'entreprise (Mr Tovo)/ACHAT-VENTE-STOCK/backend/tests/unit/DecimalTest.php" line="50" class="DecimalTest" classname="DecimalTest" assertions="2" time="0.000340">
+          <failure type="PHPUnit\Framework\ExpectationFailedException">DecimalTest::testRescaleRounds
+Failed asserting that 12350 is identical to 1240000.
+
+/home/timain/Documents/Bosse/S5/Getsion d'entreprise (Mr Tovo)/ACHAT-VENTE-STOCK/backend/tests/unit/DecimalTest.php:53</failure>
+        </testcase>
+      </testsuite>
+      <testsuite name="HealthTest" file="/home/timain/Documents/Bosse/S5/Getsion d'entreprise (Mr Tovo)/ACHAT-VENTE-STOCK/backend/tests/unit/HealthTest.php" tests="2" assertions="3" errors="0" failures="0" skipped="0" time="0.005102">
+        <testcase name="testIsDefinedAppPath" file="/home/timain/Documents/Bosse/S5/Getsion d'entreprise (Mr Tovo)/ACHAT-VENTE-STOCK/backend/tests/unit/HealthTest.php" line="12" class="HealthTest" classname="HealthTest" assertions="1" time="0.000563"/>
+        <testcase name="testBaseUrlHasBeenSet" file="/home/timain/Documents/Bosse/S5/Getsion d'entreprise (Mr Tovo)/ACHAT-VENTE-STOCK/backend/tests/unit/HealthTest.php" line="17" class="HealthTest" classname="HealthTest" assertions="2" time="0.004538"/>
+      </testsuite>
+      <testsuite name="MatchPolicyTest" file="/home/timain/Documents/Bosse/S5/Getsion d'entreprise (Mr Tovo)/ACHAT-VENTE-STOCK/backend/tests/unit/MatchPolicyTest.php" tests="8" assertions="24" errors="0" failures="0" skipped="0" time="0.001118">
+        <testcase name="testConformingLine" file="/home/timain/Documents/Bosse/S5/Getsion d'entreprise (Mr Tovo)/ACHAT-VENTE-STOCK/backend/tests/unit/MatchPolicyTest.php" line="20" class="MatchPolicyTest" classname="MatchPolicyTest" assertions="6" time="0.000293"/>
+        <testcase name="testInvoiceQuantityAboveBillableIsRejected" file="/home/timain/Documents/Bosse/S5/Getsion d'entreprise (Mr Tovo)/ACHAT-VENTE-STOCK/backend/tests/unit/MatchPolicyTest.php" line="32" class="MatchPolicyTest" classname="MatchPolicyTest" assertions="3" time="0.000143"/>
+        <testcase name="testReturnsReduceBillableQuantity" file="/home/timain/Documents/Bosse/S5/Getsion d'entreprise (Mr Tovo)/ACHAT-VENTE-STOCK/backend/tests/unit/MatchPolicyTest.php" line="41" class="MatchPolicyTest" classname="MatchPolicyTest" assertions="2" time="0.000113"/>
+        <testcase name="testAlreadyInvoicedQuantityReducesBillableQuantity" file="/home/timain/Documents/Bosse/S5/Getsion d'entreprise (Mr Tovo)/ACHAT-VENTE-STOCK/backend/tests/unit/MatchPolicyTest.php" line="49" class="MatchPolicyTest" classname="MatchPolicyTest" assertions="2" time="0.000115"/>
+        <testcase name="testBillableQuantityNeverNegative" file="/home/timain/Documents/Bosse/S5/Getsion d'entreprise (Mr Tovo)/ACHAT-VENTE-STOCK/backend/tests/unit/MatchPolicyTest.php" line="57" class="MatchPolicyTest" classname="MatchPolicyTest" assertions="2" time="0.000113"/>
+        <testcase name="testPriceTolerance" file="/home/timain/Documents/Bosse/S5/Getsion d'entreprise (Mr Tovo)/ACHAT-VENTE-STOCK/backend/tests/unit/MatchPolicyTest.php" line="65" class="MatchPolicyTest" classname="MatchPolicyTest" assertions="5" time="0.000128"/>
+        <testcase name="testQuantityTolerance" file="/home/timain/Documents/Bosse/S5/Getsion d'entreprise (Mr Tovo)/ACHAT-VENTE-STOCK/backend/tests/unit/MatchPolicyTest.php" line="77" class="MatchPolicyTest" classname="MatchPolicyTest" assertions="2" time="0.000108"/>
+        <testcase name="testTaxRateMustMatch" file="/home/timain/Documents/Bosse/S5/Getsion d'entreprise (Mr Tovo)/ACHAT-VENTE-STOCK/backend/tests/unit/MatchPolicyTest.php" line="85" class="MatchPolicyTest" classname="MatchPolicyTest" assertions="2" time="0.000105"/>
+      </testsuite>
+      <testsuite name="TotalsCalculatorTest" file="/home/timain/Documents/Bosse/S5/Getsion d'entreprise (Mr Tovo)/ACHAT-VENTE-STOCK/backend/tests/unit/TotalsCalculatorTest.php" tests="4" assertions="15" errors="0" failures="0" skipped="0" time="0.000506">
+        <testcase name="testScenarioInvoiceTotals" file="/home/timain/Documents/Bosse/S5/Getsion d'entreprise (Mr Tovo)/ACHAT-VENTE-STOCK/backend/tests/unit/TotalsCalculatorTest.php" line="13" class="TotalsCalculatorTest" classname="TotalsCalculatorTest" assertions="5" time="0.000220"/>
+        <testcase name="testMultipleLinesAndRates" file="/home/timain/Documents/Bosse/S5/Getsion d'entreprise (Mr Tovo)/ACHAT-VENTE-STOCK/backend/tests/unit/TotalsCalculatorTest.php" line="26" class="TotalsCalculatorTest" classname="TotalsCalculatorTest" assertions="3" time="0.000104"/>
+        <testcase name="testRoundingOfTaxIsHalfUp" file="/home/timain/Documents/Bosse/S5/Getsion d'entreprise (Mr Tovo)/ACHAT-VENTE-STOCK/backend/tests/unit/TotalsCalculatorTest.php" line="38" class="TotalsCalculatorTest" classname="TotalsCalculatorTest" assertions="3" time="0.000089"/>
+        <testcase name="testReliquatAfterPartialReception" file="/home/timain/Documents/Bosse/S5/Getsion d'entreprise (Mr Tovo)/ACHAT-VENTE-STOCK/backend/tests/unit/TotalsCalculatorTest.php" line="49" class="TotalsCalculatorTest" classname="TotalsCalculatorTest" assertions="4" time="0.000092"/>
+      </testsuite>
+    </testsuite>
+  </testsuite>
+</testsuites>

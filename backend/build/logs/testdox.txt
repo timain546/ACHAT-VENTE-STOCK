@@ -1,0 +1,41 @@
+Approval Policy
+ [x] Cumulative thresholds
+ [x] Non cumulative thresholds
+ [x] Levels are sorted
+ [x] Empty levels requires nothing
+ [x] Next level and completion
+
+Decimal
+ [x] Scaled and str are exact
+ [ ] Rounding is half up
+ [x] Add sub mul div
+ [x] Percent and comparison
+ [ ] Rescale rounds
+
+Example Database
+ [x] Model find all
+ [x] Soft delete leaves row
+
+Example Session
+ [x] Session simple
+
+Health
+ [x] Is defined app path
+ [x] Base url has been set
+
+Match Policy
+ [x] Conforming line
+ [x] Invoice quantity above billable is rejected
+ [x] Returns reduce billable quantity
+ [x] Already invoiced quantity reduces billable quantity
+ [x] Billable quantity never negative
+ [x] Price tolerance
+ [x] Quantity tolerance
+ [x] Tax rate must match
+
+Totals Calculator
+ [x] Scenario invoice totals
+ [x] Multiple lines and rates
+ [x] Rounding of tax is half up
+ [x] Reliquat after partial reception
+

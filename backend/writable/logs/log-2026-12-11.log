@@ -1,0 +1,58 @@
+CRITICAL - 2026-12-11 08:18:38 --> ErrorException: Declaration of App\Controllers\Achat\Invoice::validate(int $id) must be compatible with CodeIgniter\Controller::validate($rules, array $messages = []): bool
+[Method: GET, Route: achats/factures]
+in APPPATH/Controllers/Achat/Invoice.php on line 112.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-11 08:44:16 --> ErrorException: Declaration of App\Controllers\Achat\Receipt::validate(int $id) must be compatible with CodeIgniter\Controller::validate($rules, array $messages = []): bool
+[Method: GET, Route: achats/receptions]
+in APPPATH/Controllers/Achat/Receipt.php on line 66.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-11 08:44:19 --> ErrorException: Declaration of App\Controllers\Achat\Receipt::validate(int $id) must be compatible with CodeIgniter\Controller::validate($rules, array $messages = []): bool
+[Method: GET, Route: achats/receptions]
+in APPPATH/Controllers/Achat/Receipt.php on line 66.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-11 08:45:11 --> ErrorException: Declaration of App\Controllers\Achat\Receipt::validate(int $id) must be compatible with CodeIgniter\Controller::validate($rules, array $messages = []): bool
+[Method: GET, Route: achats/receptions]
+in APPPATH/Controllers/Achat/Receipt.php on line 66.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-11 08:53:21 --> ErrorException: Declaration of App\Controllers\Achat\Invoice::validate(int $id) must be compatible with CodeIgniter\Controller::validate($rules, array $messages = []): bool
+[Method: GET, Route: achats/factures]
+in APPPATH/Controllers/Achat/Invoice.php on line 112.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-11 09:14:03 --> ErrorException: Declaration of App\Controllers\Achat\Receipt::validate(int $id) must be compatible with CodeIgniter\Controller::validate($rules, array $messages = []): bool
+[Method: GET, Route: achats/receptions]
+in APPPATH/Controllers/Achat/Receipt.php on line 66.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-11 09:14:05 --> ErrorException: Declaration of App\Controllers\Achat\Receipt::validate(int $id) must be compatible with CodeIgniter\Controller::validate($rules, array $messages = []): bool
+[Method: GET, Route: achats/receptions]
+in APPPATH/Controllers/Achat/Receipt.php on line 66.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-11 09:17:06 --> ErrorException: Declaration of App\Controllers\Achat\Receipt::validate(int $id) must be compatible with CodeIgniter\Controller::validate($rules, array $messages = []): bool
+[Method: GET, Route: achats/receptions]
+in APPPATH/Controllers/Achat/Receipt.php on line 66.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-11 09:31:18 --> ErrorException: Declaration of App\Controllers\Achat\Receipt::validate(int $id) must be compatible with CodeIgniter\Controller::validate($rules, array $messages = []): bool
+[Method: CLI, Route: routes]
+in APPPATH/Controllers/Achat/Receipt.php on line 66.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-11 10:44:26 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "créer"
+[Method: GET, Route: achats/receptions/cr%C3%A9er]
+in SYSTEMPATH/Router/Router.php on line 768.
+ 1 SYSTEMPATH/Router/Router.php(219): CodeIgniter\Router\Router->checkDisallowedChars()
+ 2 SYSTEMPATH/CodeIgniter.php(829): CodeIgniter\Router\Router->handle()
+ 3 SYSTEMPATH/CodeIgniter.php(441): CodeIgniter\CodeIgniter->tryToRouteIt()
+ 4 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+ 5 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/home/timain/Documents/Bosse/S5/Getsion d\'entreprise (Mr Tovo)/ACHAT-VENTE-STOCK/backend/public/index.php')
+CRITICAL - 2026-12-11 10:45:15 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "créer"
+[Method: GET, Route: achats/receptions/cr%C3%A9er/1]
+in SYSTEMPATH/Router/Router.php on line 768.
+ 1 SYSTEMPATH/Router/Router.php(219): CodeIgniter\Router\Router->checkDisallowedChars()
+ 2 SYSTEMPATH/CodeIgniter.php(829): CodeIgniter\Router\Router->handle()
+ 3 SYSTEMPATH/CodeIgniter.php(441): CodeIgniter\CodeIgniter->tryToRouteIt()
+ 4 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest()
+ 5 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 7 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 8 SYSTEMPATH/rewrite.php(44): require_once('/home/timain/Documents/Bosse/S5/Getsion d\'entreprise (Mr Tovo)/ACHAT-VENTE-STOCK/backend/public/index.php')
